@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T20:50:31.191259+00:00",
+  "last_updated": "2026-12-04T10:30:35.933611+00:00",
   "gyms": [
     {
       "id": "knot",
@@ -33,7 +33,7 @@
           "source_url": "https://www.bouldering-knot.com/blog"
         }
       ],
-      "last_checked": "2026-12-03T20:49:17.768221+00:00",
+      "last_checked": "2026-12-04T10:29:18.419934+00:00",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
           "source_url": "https://pinna2.com/"
         }
       ],
-      "last_checked": "2026-12-03T20:49:20.306534+00:00",
+      "last_checked": "2026-12-04T10:29:21.362359+00:00",
       "error": null
     },
     {
@@ -110,7 +110,7 @@
           "source_url": "https://www.d-b-c.jp/top/sengen-cho/"
         }
       ],
-      "last_checked": "2026-12-03T20:49:23.789575+00:00",
+      "last_checked": "2026-12-04T10:29:24.917404+00:00",
       "error": null
     },
     {
@@ -159,7 +159,7 @@
           "source_url": "https://colorfulrock.com/schedule"
         }
       ],
-      "last_checked": "2026-12-03T20:49:32.991093+00:00",
+      "last_checked": "2026-12-04T10:29:34.199499+00:00",
       "error": null
     },
     {
@@ -201,14 +201,14 @@
           "source_url": "https://climbing-cuore.com/news"
         },
         {
-          "title": "11月 営業カレンダー - 名古屋でボルダリングするなら クライミングジム クオーレ",
+          "title": "年末年始 営業のご案内 - 名古屋でボルダリングするなら クライミングジム クオーレ",
           "keyword": "初めての",
           "date": null,
-          "summary": "11月 営業カレンダー - 名古屋でボルダリングするなら クライミングジム クオーレ 初めての方へ お子様のご利用 SIGN UP 初回利用登録はこちら FLEEK",
-          "source_url": "https://climbing-cuore.com/news/11%e6%9c%88%e3%80%80%e5%96%b6%e6%a5%ad%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc-3/"
+          "summary": "年末年始 営業のご案内 - 名古屋でボルダリングするなら クライミングジム クオーレ 初めての方へ お子様のご利用 SIGN UP 初回利用登録はこちら FLEEK",
+          "source_url": "https://climbing-cuore.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-3/"
         }
       ],
-      "last_checked": "2026-12-03T20:49:40.755282+00:00",
+      "last_checked": "2026-12-04T10:29:41.784026+00:00",
       "error": null
     },
     {
@@ -221,7 +221,7 @@
       "station": null,
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-03T20:50:00.736919+00:00",
+      "last_checked": "2026-12-04T10:30:04.749402+00:00",
       "error": null
     },
     {
@@ -234,7 +234,7 @@
       "station": "名古屋市地下鉄鶴舞線植田駅",
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-03T20:50:05.470078+00:00",
+      "last_checked": "2026-12-04T10:30:09.920069+00:00",
       "error": null
     },
     {
@@ -247,8 +247,8 @@
       "station": null,
       "status": "error",
       "snippets": [],
-      "last_checked": "2026-12-03T20:50:14.799580+00:00",
-      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7072f203a690>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
+      "last_checked": "2026-12-04T10:30:19.442686+00:00",
+      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x76b615a83950>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
     }
   ]
 }
