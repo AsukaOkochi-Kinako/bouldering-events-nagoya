@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T06:58:38.163321+00:00",
+  "last_updated": "2026-12-09T05:16:43.485292+00:00",
   "gyms": [
     {
       "id": "knot",
@@ -33,7 +33,7 @@
           "source_url": "https://www.bouldering-knot.com/blog"
         }
       ],
-      "last_checked": "2026-12-08T06:57:28.706318+00:00",
+      "last_checked": "2026-12-09T05:15:33.573180+00:00",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
           "source_url": "https://pinna2.com/"
         }
       ],
-      "last_checked": "2026-12-08T06:57:31.554783+00:00",
+      "last_checked": "2026-12-09T05:15:36.995148+00:00",
       "error": null
     },
     {
@@ -110,7 +110,7 @@
           "source_url": "https://www.d-b-c.jp/top/sengen-cho/"
         }
       ],
-      "last_checked": "2026-12-08T06:57:34.566929+00:00",
+      "last_checked": "2026-12-09T05:15:40.131628+00:00",
       "error": null
     },
     {
@@ -159,7 +159,7 @@
           "source_url": "https://colorfulrock.com/schedule"
         }
       ],
-      "last_checked": "2026-12-08T06:57:43.485056+00:00",
+      "last_checked": "2026-12-09T05:15:48.079772+00:00",
       "error": null
     },
     {
@@ -208,7 +208,7 @@
           "source_url": "https://climbing-cuore.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-3/"
         }
       ],
-      "last_checked": "2026-12-08T06:57:49.694222+00:00",
+      "last_checked": "2026-12-09T05:15:54.627498+00:00",
       "error": null
     },
     {
@@ -221,7 +221,7 @@
       "station": null,
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-08T06:58:07.026804+00:00",
+      "last_checked": "2026-12-09T05:16:13.383757+00:00",
       "error": null
     },
     {
@@ -234,7 +234,7 @@
       "station": "名古屋市地下鉄鶴舞線植田駅",
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-08T06:58:11.326668+00:00",
+      "last_checked": "2026-12-09T05:16:18.433991+00:00",
       "error": null
     },
     {
@@ -247,8 +247,8 @@
       "station": null,
       "status": "error",
       "snippets": [],
-      "last_checked": "2026-12-08T06:58:21.818784+00:00",
-      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7df361590890>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
+      "last_checked": "2026-12-09T05:16:27.080903+00:00",
+      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7c6e0878ca10>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
     }
   ]
 }
