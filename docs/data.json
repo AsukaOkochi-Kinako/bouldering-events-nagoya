@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T09:10:21.748748+00:00",
+  "last_updated": "2026-12-11T10:46:09.246285+00:00",
   "gyms": [
     {
       "id": "knot",
@@ -12,28 +12,28 @@
       "status": "found",
       "snippets": [
         {
-          "title": "ボルダリング上達の鍵はホールドの持ち方｜WATALABO開催レポート",
+          "title": "全身で解く、74の課題。半年ぶりの全面ホールド替え「瑠璃壁」公開！",
           "keyword": "試し履き",
-          "date": "2026年11月28日（土）",
-          "summary": "＊＊返礼品ラインナップ ①Bouldering House KNOT プリペイドカード（1万円分） こんな方におすすめ: 名古屋市外から定期的に登りに来てくれる方 名古屋への遠征予定があるクライマー ここがポイント: ジム利用料に使えるプリペイドカードです 11月1日 【名古屋】LA SPORTIVA（スポルティバ）ク",
+          "date": "11月29日",
+          "summary": "｜名古屋・ボルダリングハウスノット Atsushi 11月6日 【名古屋】LA SPORTIVA（スポルティバ）クライミングシューズ試し履き会開催",
           "source_url": "https://www.bouldering-knot.com/blog"
         },
         {
           "title": "【名古屋】LA SPORTIVA（スポルティバ）クライミングシューズ試し履き会開催！人気4モデルを履き比べ",
           "keyword": "試し履き",
-          "date": "2026年10月17日（土）",
-          "summary": "【名古屋】LA SPORTIVA（スポルティバ）クライミングシューズ試し履き会開催　人気4モデルを履き比べ 名古屋市西区・円頓寺商店街のボルダリングハウスノットでは、2026年10月17日（土）から10月24日（土）まで、イタリアのクライミングシューズブランド「LA SPORTIVA（スポルティバ）」の試し履き会を開催",
+          "date": "10月17日",
+          "summary": "【名古屋】LA SPORTIVA（スポルティバ）クライミングシューズ試し履き会開催",
           "source_url": "https://www.bouldering-knot.com/blog"
         },
         {
-          "title": "お知らせ・ブログ｜ボルダリングハウスノット",
+          "title": "Atsushi",
           "keyword": "試し履き",
-          "date": "2026年10月17日（土）",
-          "summary": "名古屋市西区・円頓寺商店街のボルダリングハウスノットでは、2026年10月17日（土）から10月24日（土）まで、イタリアのクライミングシューズブランド「LA SPORTIVA（スポルティバ）」の試し履き会を開催します　試し履きに追加料金はかかりません",
-          "source_url": "https://www.bouldering-knot.com/blog"
+          "date": "11月6日",
+          "summary": "11月6日 【名古屋】LA SPORTIVA（スポルティバ）クライミングシューズ試し履き会開催",
+          "source_url": "https://www.bouldering-knot.com/single-post/christmassale2026"
         }
       ],
-      "last_checked": "2026-12-10T09:09:19.483580+00:00",
+      "last_checked": "2026-12-11T10:45:05.451929+00:00",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
           "source_url": "https://pinna2.com/"
         }
       ],
-      "last_checked": "2026-12-10T09:09:22.417221+00:00",
+      "last_checked": "2026-12-11T10:45:08.998815+00:00",
       "error": null
     },
     {
@@ -110,7 +110,7 @@
           "source_url": "https://www.d-b-c.jp/top/sengen-cho/"
         }
       ],
-      "last_checked": "2026-12-10T09:09:25.364870+00:00",
+      "last_checked": "2026-12-11T10:45:12.305131+00:00",
       "error": null
     },
     {
@@ -159,7 +159,7 @@
           "source_url": "https://colorfulrock.com/schedule"
         }
       ],
-      "last_checked": "2026-12-10T09:09:33.417225+00:00",
+      "last_checked": "2026-12-11T10:45:20.075734+00:00",
       "error": null
     },
     {
@@ -208,7 +208,7 @@
           "source_url": "https://climbing-cuore.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-3/"
         }
       ],
-      "last_checked": "2026-12-10T09:09:39.660318+00:00",
+      "last_checked": "2026-12-11T10:45:26.590452+00:00",
       "error": null
     },
     {
@@ -221,7 +221,7 @@
       "station": null,
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-10T09:09:52.859398+00:00",
+      "last_checked": "2026-12-11T10:45:40.360734+00:00",
       "error": null
     },
     {
@@ -234,7 +234,7 @@
       "station": "名古屋市地下鉄鶴舞線植田駅",
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-10T09:09:57.314060+00:00",
+      "last_checked": "2026-12-11T10:45:45.115829+00:00",
       "error": null
     },
     {
@@ -247,8 +247,8 @@
       "station": null,
       "status": "error",
       "snippets": [],
-      "last_checked": "2026-12-10T09:10:05.369559+00:00",
-      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x70fcbd4b9a90>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
+      "last_checked": "2026-12-11T10:45:52.888444+00:00",
+      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7ee85eac3dd0>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
     }
   ]
 }
