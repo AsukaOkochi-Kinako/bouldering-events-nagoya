@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T09:24:52.056338+00:00",
+  "last_updated": "2026-12-17T01:41:45.526427+00:00",
   "gyms": [
     {
       "id": "knot",
@@ -24,16 +24,9 @@
           "date": "10月17日",
           "summary": "【名古屋】LA SPORTIVA（スポルティバ）クライミングシューズ試し履き会開催",
           "source_url": "https://www.bouldering-knot.com/blog"
-        },
-        {
-          "title": "Atsushi",
-          "keyword": "試し履き",
-          "date": "11月6日",
-          "summary": "11月6日 【名古屋】LA SPORTIVA（スポルティバ）クライミングシューズ試し履き会開催",
-          "source_url": "https://www.bouldering-knot.com/single-post/christmassale2026"
         }
       ],
-      "last_checked": "2026-12-16T09:23:44.112003+00:00",
+      "last_checked": "2026-12-17T01:40:34.880367+00:00",
       "error": null
     },
     {
@@ -61,7 +54,7 @@
           "source_url": "https://pinna2.com/"
         }
       ],
-      "last_checked": "2026-12-16T09:23:50.073175+00:00",
+      "last_checked": "2026-12-17T01:40:39.523571+00:00",
       "error": null
     },
     {
@@ -110,7 +103,7 @@
           "source_url": "https://www.d-b-c.jp/top/sengen-cho/"
         }
       ],
-      "last_checked": "2026-12-16T09:23:53.076329+00:00",
+      "last_checked": "2026-12-17T01:40:43.609549+00:00",
       "error": null
     },
     {
@@ -159,7 +152,7 @@
           "source_url": "https://colorfulrock.com/schedule"
         }
       ],
-      "last_checked": "2026-12-16T09:24:01.047614+00:00",
+      "last_checked": "2026-12-17T01:40:52.680395+00:00",
       "error": null
     },
     {
@@ -208,7 +201,7 @@
           "source_url": "https://climbing-cuore.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-3/"
         }
       ],
-      "last_checked": "2026-12-16T09:24:07.432851+00:00",
+      "last_checked": "2026-12-17T01:40:59.952808+00:00",
       "error": null
     },
     {
@@ -221,7 +214,7 @@
       "station": null,
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-16T09:24:21.004031+00:00",
+      "last_checked": "2026-12-17T01:41:13.526334+00:00",
       "error": null
     },
     {
@@ -234,7 +227,7 @@
       "station": "名古屋市地下鉄鶴舞線植田駅",
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-16T09:24:27.394689+00:00",
+      "last_checked": "2026-12-17T01:41:19.746631+00:00",
       "error": null
     },
     {
@@ -247,8 +240,8 @@
       "station": null,
       "status": "error",
       "snippets": [],
-      "last_checked": "2026-12-16T09:24:35.689598+00:00",
-      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7a086f139be0>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
+      "last_checked": "2026-12-17T01:41:29.059758+00:00",
+      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x703db9da3d40>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
     }
   ]
 }
