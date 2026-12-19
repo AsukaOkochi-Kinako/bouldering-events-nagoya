@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T00:04:09.020331+00:00",
+  "last_updated": "2026-12-19T23:42:13.985759+00:00",
   "gyms": [
     {
       "id": "knot",
@@ -33,7 +33,7 @@
           "source_url": "https://www.bouldering-knot.com/single-post/thoufu202701"
         }
       ],
-      "last_checked": "2026-12-19T00:02:36.960262+00:00",
+      "last_checked": "2026-12-19T23:41:03.669471+00:00",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
           "source_url": "https://pinna2.com/"
         }
       ],
-      "last_checked": "2026-12-19T00:02:40.553710+00:00",
+      "last_checked": "2026-12-19T23:41:07.651860+00:00",
       "error": null
     },
     {
@@ -110,7 +110,7 @@
           "source_url": "https://www.d-b-c.jp/top/sengen-cho/"
         }
       ],
-      "last_checked": "2026-12-19T00:02:43.647311+00:00",
+      "last_checked": "2026-12-19T23:41:11.179438+00:00",
       "error": null
     },
     {
@@ -121,10 +121,46 @@
       "instagram_primary": false,
       "note": null,
       "station": "東海通駅",
-      "status": "error",
-      "snippets": [],
-      "last_checked": "2026-12-19T00:02:51.439647+00:00",
-      "error": "HTTPSConnectionPool(host='colorfulrock.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='colorfulrock.com', port=443) at 0x7fc886f49670>, 'Connection to colorfulrock.com timed out. (connect timeout=15)'))"
+      "status": "found",
+      "snippets": [
+        {
+          "title": "名古屋でボルダリングなら、カラフルロック。",
+          "keyword": "初めての",
+          "date": "2026年7月14日",
+          "summary": "名古屋市港区 初心者から上級者まで 初めて キッズ 壁・設備 料金 お知らせ ブログ アクセス FAQ EN KO 中文 料金を見る 体験予約 初めて 壁・設備 料金 お知らせ ブログ アクセス FAQ お問い合わせ 事前会員登録 初めての体験を予約する English 한국어 中文 営業時間変更 11/24（火）は1",
+          "source_url": "https://colorfulrock.com/"
+        },
+        {
+          "title": "必要なものは、動きやすい服と靴下だけ。",
+          "keyword": "初めての",
+          "date": null,
+          "summary": "子供・キッズスクールの案内 団体・貸切の案内 初めての流れを見る",
+          "source_url": "https://colorfulrock.com/"
+        },
+        {
+          "title": "名古屋の本格ボルダリングジム｜壁の種類・設備・中上級者向け課題充実",
+          "keyword": "初めての",
+          "date": null,
+          "summary": "名古屋市港区 初心者から上級者まで 初めて キッズ 壁・設備 料金 お知らせ ブログ アクセス FAQ EN KO 中文 料金を見る 体験予約 初めて 壁・設備 料金 お知らせ ブログ アクセス FAQ お問い合わせ 事前会員登録 初めての体験を予約する English 한국어 中文 トップ / 壁と設備 名古屋の本格",
+          "source_url": "https://colorfulrock.com/facility-information"
+        },
+        {
+          "title": "トップページ",
+          "keyword": "はじめての",
+          "date": null,
+          "summary": "トップページ はじめての方へ GUEST PRICE ACCESS 壁の種類・設備一覧",
+          "source_url": "https://colorfulrock.com/category/colorfulrock"
+        },
+        {
+          "title": "予約受付に反映中の営業変更",
+          "keyword": "体験会",
+          "date": "12月6日（日）",
+          "summary": "12/15（火）19:00からタケトレ 、 12/19（土）・20（日）に年末のスイーツ販売会 、 12/23（水）に楽動整体 施術体験会 、 12/26（土）・27（日）の午前に冬休みの親子ボルダリング体験の日 があります　ドバイチョコ餅 1個350円など） 12月23日（水） 楽動整体 施術体験会 12月26日（土",
+          "source_url": "https://colorfulrock.com/schedule"
+        }
+      ],
+      "last_checked": "2026-12-19T23:41:19.827990+00:00",
+      "error": null
     },
     {
       "id": "cuore",
@@ -172,7 +208,7 @@
           "source_url": "https://climbing-cuore.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-3/"
         }
       ],
-      "last_checked": "2026-12-19T00:03:07.812346+00:00",
+      "last_checked": "2026-12-19T23:41:28.063891+00:00",
       "error": null
     },
     {
@@ -185,7 +221,7 @@
       "station": null,
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-19T00:03:31.596500+00:00",
+      "last_checked": "2026-12-19T23:41:42.776729+00:00",
       "error": null
     },
     {
@@ -195,11 +231,11 @@
       "instagram_handle": null,
       "instagram_primary": false,
       "note": null,
-      "station": null,
-      "status": "error",
+      "station": "名古屋市地下鉄鶴舞線植田駅",
+      "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-19T00:03:36.257504+00:00",
-      "error": "HTTPSConnectionPool(host='tenova-climbing.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tenova-climbing.com', port=443) at 0x7fc887a1de20>, 'Connection to tenova-climbing.com timed out. (connect timeout=15)'))"
+      "last_checked": "2026-12-19T23:41:47.597091+00:00",
+      "error": null
     },
     {
       "id": "soleil",
@@ -211,8 +247,8 @@
       "station": null,
       "status": "error",
       "snippets": [],
-      "last_checked": "2026-12-19T00:03:52.632050+00:00",
-      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7fc8871a75f0>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
+      "last_checked": "2026-12-19T23:41:57.577119+00:00",
+      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7fa4843a0bc0>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
     }
   ]
 }
