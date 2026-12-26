@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T01:01:10.854413+00:00",
+  "last_updated": "2026-12-26T00:49:16.075555+00:00",
   "gyms": [
     {
       "id": "knot",
@@ -11,7 +11,7 @@
       "station": "名古屋駅",
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-25T01:00:18.492292+00:00",
+      "last_checked": "2026-12-26T00:48:10.206362+00:00",
       "error": null
     },
     {
@@ -39,7 +39,7 @@
           "source_url": "https://pinna2.com/"
         }
       ],
-      "last_checked": "2026-12-25T01:00:23.484518+00:00",
+      "last_checked": "2026-12-26T00:48:14.051294+00:00",
       "error": null
     },
     {
@@ -88,7 +88,7 @@
           "source_url": "https://www.d-b-c.jp/top/sengen-cho/"
         }
       ],
-      "last_checked": "2026-12-25T01:00:26.480734+00:00",
+      "last_checked": "2026-12-26T00:48:17.309043+00:00",
       "error": null
     },
     {
@@ -137,7 +137,7 @@
           "source_url": "https://colorfulrock.com/category/colorfulrock"
         }
       ],
-      "last_checked": "2026-12-25T01:00:34.534922+00:00",
+      "last_checked": "2026-12-26T00:48:25.878413+00:00",
       "error": null
     },
     {
@@ -186,7 +186,7 @@
           "source_url": "https://climbing-cuore.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-3/"
         }
       ],
-      "last_checked": "2026-12-25T01:00:40.448651+00:00",
+      "last_checked": "2026-12-26T00:48:32.844230+00:00",
       "error": null
     },
     {
@@ -199,7 +199,7 @@
       "station": null,
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-25T01:00:52.312379+00:00",
+      "last_checked": "2026-12-26T00:48:46.380676+00:00",
       "error": null
     },
     {
@@ -212,7 +212,7 @@
       "station": "名古屋市地下鉄鶴舞線植田駅",
       "status": "not_found",
       "snippets": [],
-      "last_checked": "2026-12-25T01:00:57.030084+00:00",
+      "last_checked": "2026-12-26T00:48:50.889401+00:00",
       "error": null
     },
     {
@@ -222,40 +222,11 @@
       "instagram_handle": null,
       "instagram_primary": false,
       "note": null,
-      "station": "地下鉄東山線の藤が丘駅",
-      "status": "found",
-      "snippets": [
-        {
-          "title": "愛知県長久手市熊田313 クライミングジムソレイユ",
-          "keyword": "はじめての",
-          "date": null,
-          "summary": "愛知県長久手市熊田313 クライミングジムソレイユ はじめての方へ スクール・サークル プライベートレッスン キッズスクール クライミングジムソレイユへ",
-          "source_url": "https://climbing-gym-soleil2.com/"
-        },
-        {
-          "title": "初心者も気軽に",
-          "keyword": "クライミング体験",
-          "date": null,
-          "summary": "初心者も気軽に クライミング体験 「多くの方にボルダリングに挑戦してほしい」という思いから2012年に名古屋でオープンいたしました",
-          "source_url": "https://climbing-gym-soleil2.com/"
-        },
-        {
-          "title": "皆様のご来店をお待ちしております。",
-          "keyword": "はじめての",
-          "date": null,
-          "summary": "はじめての方へ 子供もたくさん楽しめる 3歳以上のお子様であればどなたでも利用可能です",
-          "source_url": "https://climbing-gym-soleil2.com/"
-        },
-        {
-          "title": "お問い合わせはこちら",
-          "keyword": "はじめての",
-          "date": null,
-          "summary": "お問い合わせはこちら はじめての方へ スタッフ紹介 プライベートレッスン キッズスクール 当ジムの特徴",
-          "source_url": "https://climbing-gym-soleil2.com/"
-        }
-      ],
-      "last_checked": "2026-12-25T01:01:05.209299+00:00",
-      "error": null
+      "station": null,
+      "status": "error",
+      "snippets": [],
+      "last_checked": "2026-12-26T00:48:59.670954+00:00",
+      "error": "HTTPSConnectionPool(host='climbing-gym-soleil2.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='climbing-gym-soleil2.com', port=443) at 0x7fdb6467af30>, 'Connection to climbing-gym-soleil2.com timed out. (connect timeout=15)'))"
     }
   ]
 }
